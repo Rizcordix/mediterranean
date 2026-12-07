@@ -65,6 +65,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta name="facebook-domain-verification" content="cj7x8sqlsqv3u5pqxgb4nvk30bnwku" />
         <Script
           id="gtm-script"
           strategy="afterInteractive"
